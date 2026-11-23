@@ -581,12 +581,6 @@
 "dir": "",
 "nom": "COMMUNE DE LUNEVILLE"
 },
-"215403544": {
-"actif": true,
-"adr": "LE VILLAGE 54330 MARTHEMONT",
-"dir": "",
-"nom": "COMMUNE DE MARTHEMONT"
-},
 "215403577": {
 "actif": true,
 "adr": "14 RUE DU 15 SEPTEMBRE 1944 54320 MAXEVILLE",
@@ -844,12 +838,6 @@
 "adr": "PLACE DE LA MAIRIE 57330 HETTANGE-GRANDE",
 "dir": "",
 "nom": "COMMUNE D'HETTANGE GRANDE"
-},
-"215703315": {
-"actif": true,
-"adr": "1 RUE FONTAINE 57920 HOMBOURG-BUDANGE",
-"dir": "",
-"nom": "COMMUNE D HOMBOURG BUDANGE"
 },
 "215703430": {
 "actif": true,
@@ -1217,12 +1205,6 @@
 "dir": "",
 "nom": "COMMUNE DE REMIREMONT"
 },
-"218804268": {
-"actif": true,
-"adr": "1 PLACE DU 2 OCTOBRE 1944 88560 SAINT-MAURICE-SUR-MOSELLE",
-"dir": "",
-"nom": "COMMUNE DE SAINT MAURICE SUR MOSELLE"
-},
 "218804292": {
 "actif": true,
 "adr": "1 RUE DE L'EGLISE 88200 SAINT-NABORD",
@@ -1385,12 +1367,6 @@
 "dir": "",
 "nom": "CENTRE PSYCHOTHERAPIQUE DE NANCY (CPN)"
 },
-"265401505": {
-"actif": true,
-"adr": "4 RUE LEON PARISOT 54110 ROSIERES-AUX-SALINES",
-"dir": "",
-"nom": "CARREFOUR ACCOMPAGNEMENT PUB SOCIAL (CAPS)"
-},
 "265500025": {
 "actif": true,
 "adr": "1 BOULEVARD D'ARGONNE 55000 BAR-LE-DUC",
@@ -1474,12 +1450,6 @@
 "adr": "113 AVENUE ISOLA BELLA - ROSELLA HIGHTOWER 06400 CANNES",
 "dir": "Hugues DANJOU (Membre du directoire)",
 "nom": "DANJOU LORRAINE DISTRIBUTION (DLD)"
-},
-"303059208": {
-"actif": true,
-"adr": "44 RTE DE MORBIEUX 88160 RAMONCHAMP",
-"dir": "Michel HATIER (HATIER) (Président de SAS)",
-"nom": "HP2E"
 },
 "305524746": {
 "actif": true,
@@ -2129,12 +2099,6 @@
 "dir": "Hugues FOURMENTRAUX (Directeur Général)",
 "nom": "VINCI CONSTRUCTION FRANCE"
 },
-"380538207": {
-"actif": true,
-"adr": "26 CHE DE LIGNEVILLE 88320 MARTIGNY-LES-BAINS",
-"dir": "Sylvain HEREL (HEREL) (Gérant)",
-"nom": "GAEC DES BISSENOTS"
-},
 "380671560": {
 "actif": true,
 "adr": "21 RUE GAMBETTA 54000 NANCY",
@@ -2284,12 +2248,6 @@
 "adr": "FERME DU MOULIN 55300 MECRIN",
 "dir": "Aurelien HANNEL (Gérant)",
 "nom": "SCEA DU MOULIN PIERRE"
-},
-"389517061": {
-"actif": true,
-"adr": "222 RUE VICTOR DE LESPINATS 54230 NEUVES-MAISONS",
-"dir": "Damien PERAUDIN (Directeur Général)",
-"nom": "SAM SOCIETE DES ACIERS D'ARMATURE POUR LE BETON (SAM)"
 },
 "389844879": {
 "actif": true,
@@ -2458,12 +2416,6 @@
 "adr": "25 RUE DU DOCTEUR SCHWEITZER 57130 ARS-SUR-MOSELLE",
 "dir": "Fabrice LEVY (LEVY) (Président de SAS)",
 "nom": "CHARCU-PAC LES PROVINCES"
-},
-"400974242": {
-"actif": true,
-"adr": "32 RUE SAINT LEON 54000 NANCY",
-"dir": "Jean-Claude BARTHELET (Administrateur)",
-"nom": "OFFICE PUBLIC DE L'HABITAT DE LA METROPOLE DU GRAND NANCY (OPH DE LA METROPOLE)"
 },
 "401591508": {
 "actif": true,
@@ -3220,12 +3172,6 @@
 "adr": "37 RUE PROSPER CABIROL 54940 BELLEVILLE",
 "dir": "Anabela BORGES CAEIRO (Gérant)",
 "nom": "SCI ANABELA"
-},
-"452514292": {
-"actif": true,
-"adr": "CHEZ MR BLOT DOMINIQUE 2 RUE DU HAUT BERNARD 52300 SAINT-URBAIN-MACONCOURT",
-"dir": "Dominique BLOT (Gérant et associé indéfiniment responsable)",
-"nom": "SCI DE LA ROUSSE"
 },
 "453233728": {
 "actif": true,
@@ -4127,12 +4073,6 @@
 "dir": "Marie KUHLMANN (DOMAS) (Autre)",
 "nom": "SCEA FERME PIERRE"
 },
-"539812685": {
-"actif": true,
-"adr": "18 RUE JACQUES AUGUSTIN 88100 SAINT-DIE-DES-VOSGES",
-"dir": "Laurent FRANCHOIS (Président de SAS)",
-"nom": "PATISSERIE LAURENT"
-},
 "543780548": {
 "actif": true,
 "adr": "36 AVENUE AMILCAR CABRAL 93200 SAINT-DENIS",
@@ -4474,12 +4414,6 @@
 "adr": "CHEZ MR ET MME PIERRE PETI 10 RUE GABRIEL BOUSSELIN 55300 BOUCONVILLE-SUR-MADT",
 "dir": "Patrick PETITCOLAS (Gérant)",
 "nom": "EARL DE BOUCONVILLE"
-},
-"783384704": {
-"actif": true,
-"adr": "14 AVENUE RAYMOND POINCARE 55100 BRAS-SUR-MEUSE",
-"dir": "",
-"nom": "MAISON FAMILIALE RURALE D'EDUCATION ET D'ORIENTATION DE BRAS SUR MEUSE"
 },
 "783398753": {
 "actif": true,
@@ -4949,12 +4883,6 @@
 "dir": "Celal KARABAY (Gérant)",
 "nom": "NOVAHOMES"
 },
-"819195611": {
-"actif": true,
-"adr": "13 ALLEE DU PLEIN SOLEIL 88310 CORNIMONT",
-"dir": "Marie GERARD (BONNARD) (Gérant et associé indéfiniment responsable)",
-"nom": "SCI DU PLEIN SOLEIL"
-},
 "819342775": {
 "actif": true,
 "adr": "1 ROUTE DE MARTIGNY 88300 TRANQUEVILLE-GRAUX",
@@ -5206,12 +5134,6 @@
 "adr": "24 AVENUE CHARLES DE GAULLE 54425 PULNOY",
 "dir": "Valentin BROUSSIER (Gérant)",
 "nom": "BROUSSIER BOIS CREATION (BROUSSIER BOIS CREATION) (B.B.C.)"
-},
-"830096400": {
-"actif": true,
-"adr": "9 RUE JOSEPH FERRY 54190 VILLERUPT",
-"dir": "Donato MARCHIONE (Gérant)",
-"nom": "JERILES FRANCE"
 },
 "830854071": {
 "actif": true,
@@ -5639,12 +5561,6 @@
 "dir": "Ismail CETINKAYA (Président de SAS)",
 "nom": "C I CONSTRUCTIONS"
 },
-"852011170": {
-"actif": true,
-"adr": "129 RUE DE LA HOUVE 57150 CREUTZWALD",
-"dir": "Christian ARQUER (Associé indéfiniment responsable)",
-"nom": "SCI AM DESIGN IMMO"
-},
 "852046002": {
 "actif": true,
 "adr": "114 RUE DE BANVOIE 54330 THELOD",
@@ -5704,12 +5620,6 @@
 "adr": "50 RUE PRINCIPALE 57645 NOISSEVILLE",
 "dir": "Marc ABEL (Président de SAS)",
 "nom": "A.J.T.P. (ABEL & JACQUEMIN TRAVAUX PUBLICS)"
-},
-"878395110": {
-"actif": true,
-"adr": "53 BOULEVARD CHARLEMAGNE 54000 NANCY",
-"dir": "Pierre MELBECHER (Président de SAS)",
-"nom": "PGM IMMO"
 },
 "878507672": {
 "actif": true,
@@ -5999,12 +5909,6 @@
 "dir": "Melanie CORREIA TEIXEIRA (BARBOSA DA ROCHA) (Associé indéfiniment responsable)",
 "nom": "SCI PMNL"
 },
-"890541550": {
-"actif": true,
-"adr": "8 RUE DES ROSES 57450 HENRIVILLE",
-"dir": "Myriam SCARPINO (MELIS) (Gérant et associé indéfiniment responsable)",
-"nom": "SCI NIQUEL"
-},
 "891121840": {
 "actif": true,
 "adr": "33 CHEMIN DE LA MALGRANGE 57100 THIONVILLE",
@@ -6244,12 +6148,6 @@
 "adr": "MAISON DE MADINE 55210 NONSARD-LAMARCHE",
 "dir": "Valerie DEBORD-HUYGHE (DEBORD) (Administrateur)",
 "nom": "SPL CHAMBLEY - MADINE (SPL CHAMBLEY MADINE)"
-},
-"901105338": {
-"actif": true,
-"adr": "RUE DU VIEIL AMNEVILLE 57360 AMNEVILLE",
-"dir": "Bruno POQUET (Président de SAS)",
-"nom": "ORNE RECYCLAGE"
 },
 "901249987": {
 "actif": true,
@@ -6527,23 +6425,11 @@
 "dir": "Issam AMRAOUZA (Autre)",
 "nom": "SCI LINA"
 },
-"913079497": {
-"actif": true,
-"adr": "102 ROUTE DE LORRY 57420 LORRY-MARDIGNY",
-"dir": "Emilie BARBIER (Gérant)",
-"nom": "GROUPEMENT AGRICOLE D'EXPLOITATION EN COMMUN REMILIE (GAEC REMILIE)"
-},
 "913293171": {
 "actif": true,
 "adr": "128 RUE LA BOETIE 75008 PARIS",
 "dir": "Pascal DISCH (Président de SAS)",
 "nom": "DE BEAUNE INVESTISSEMENT"
-},
-"913325247": {
-"actif": true,
-"adr": "32 GRAND RUE 57660 FREYBOUSE",
-"dir": "Beatrice SCHWARTZ (GRASSE) (Gérant)",
-"nom": "GROUPEMENT AGRICOLE D'EXPLOITATION EN COMMUN SCHWARTZ (GAEC SCHWARTZ)"
 },
 "913918066": {
 "actif": true,
@@ -6562,12 +6448,6 @@
 "adr": "2 PLACE DE L'EUROPE 54520 LAXOU",
 "dir": "Camille BOLY (Associé indéfiniment responsable)",
 "nom": "SCI LAXOU PROVINCES SANTE"
-},
-"914681796": {
-"actif": true,
-"adr": "33 RUE DU FOND DES PRES 57680 CORNY-SUR-MOSELLE",
-"dir": "Romain PICINALI (Gérant et associé indéfiniment responsable)",
-"nom": "PIEM"
 },
 "914760459": {
 "actif": true,
@@ -6634,12 +6514,6 @@
 "adr": "6 CHEMIN DU PATRIARCHE 88120 VAGNEY",
 "dir": "Sebastien MUNGER (MUNGER) (Gérant)",
 "nom": "LE DISTRI GOURMAND"
-},
-"920773793": {
-"actif": true,
-"adr": "1 ROUTE D'APREMONT 55300 BOUCONVILLE-SUR-MADT",
-"dir": "Florence BELARDI (Gérant)",
-"nom": "CHATEAU DES AULNES"
 },
 "921045837": {
 "actif": true,
@@ -7199,12 +7073,6 @@
 "dir": "Clairette FOURRIER (Associé indéfiniment responsable)",
 "nom": "SAGESSE ET AVENIR"
 },
-"941465726": {
-"actif": true,
-"adr": "LE NID DE CYGNE 55100 BRAS SUR MEUSE",
-"dir": "Arnaud LE GROM DE MARET (Administrateur)",
-"nom": "METHASERVISSE"
-},
 "941534133": {
 "actif": true,
 "adr": "20 RUE DE L'EGLISE 54115 VANDELEVILLE",
@@ -7655,12 +7523,6 @@
 "dir": "Delphine HUMBERT (DERDAINE) (Gérant et associé indéfiniment responsable)",
 "nom": "LES 4 H"
 },
-"951653716": {
-"actif": true,
-"adr": "PARC ARAVIS 4 ALLEE DES TILLEULS 57130 JOUY-AUX-ARCHES",
-"dir": "Florent NICOLAS (Gérant)",
-"nom": "NT LABS"
-},
 "951838572": {
 "actif": true,
 "adr": "2 IMPASSE DE LA ROSEE 57100 THIONVILLE",
@@ -8003,12 +7865,6 @@
 "dir": "Banu YETER (Associé indéfiniment responsable)",
 "nom": "SCI YETER"
 },
-"988165759": {
-"actif": true,
-"adr": "130 CHEMIN DE LA GRANGIAT 74310 SERVOZ",
-"dir": "Erik PIERRAT (Gérant)",
-"nom": "LE BLANC RUXEL"
-},
 "988274825": {
 "actif": true,
 "adr": "7 RUE JEAN JAURES 88580 SAULCY-SUR-MEURTHE",
@@ -8098,12 +7954,6 @@
 "adr": "130 IMPASSE DU TROU DE L'ENFER 70440 HAUT-DU-THEM-CHATEAU-LAMBERT",
 "dir": "Cédric BERBE (Gérant et associé indéfiniment responsable)",
 "nom": "M.S.C."
-},
-"989398656": {
-"actif": true,
-"adr": "454 IMPASSE DES ETANGS 88120 GERBAMONT",
-"dir": "Aurélie ETIENNE (DERLIN) (Gérant et associé indéfiniment responsable)",
-"nom": "FAMILY DAKLK"
 },
 "989475231": {
 "actif": true,
